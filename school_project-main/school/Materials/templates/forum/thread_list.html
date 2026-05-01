@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Твій заголовок</title>
+    <link rel="stylesheet" href="{% static 'header.css' %}">
+</head>
+<body>
+    <header class="main-navbar">
+        <div class="nav-container">
+            <div class="ten">
+                <h1>Форум</h1>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="button" type="button">Button</button>
+                <button class="button" type="button">Button</button>
+            </div>
+
+            <nav class="user-menu">
+                {% if user.is_authenticated %}
+                    <span>Привіт, <strong>{{ user.username }}</strong>!</span>
+                    <a href="{% url 'logout' %}" class="line-top"class="logout-link">Вийти</a>
+                {% else %}
+                    <a href="{% url 'login' %}">Увійти</a>
+                {% endif %}
+            </nav>
+        </div>
+    </header>
+
+    
+    <a href="/admin/Materials/thread/add/">+ Створити нову тему</a>
+    <hr>
+    <ul>
+        {% for thread in threads %}
+            <li>
+                <a href="{% url 'thread_detail' thread.pk %}">
+                    <strong>{{ thread.title }}</strong>
+                </a> 
+                <br>
+                <small>Автор: {{ thread.author.username }} | Дата: {{ thread.created_at }}</small>
+            </li>
+        {% empty %}
+            <li>На форумі поки порожньо...</li>
+        {% endfor %}
+    </ul>
+</body>
+
+<hr>
+</html>

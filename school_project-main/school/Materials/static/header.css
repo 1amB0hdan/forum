@@ -1,0 +1,115 @@
+.ten h1 {
+  font-size:34px; font-weight:500; text-transform:uppercase;
+  margin-left: -7cm;
+}
+.ten h1:before {
+    background-color: #c50000;
+    border-radius: 0.25rem;
+    content: '';
+    display: block;
+    height: 0.25rem;
+    width: 42px;
+    margin-bottom: 1.25rem;
+    
+}
+
+.line-top {
+    color: red;
+    position: relative;
+    padding-top: 1.5rem; 
+    font-size: 15px;  
+    font-weight: 500;
+    text-transform: uppercase;
+    display: inline-block; 
+}
+.hello {
+    font-size: 15px;
+}
+
+
+.line-top:before {
+    background-color: #c50000;
+    border-radius: 0.25rem;
+    content: '';
+    display: block;
+    height: 0.25rem;
+    width: 42px;
+    position: absolute; 
+    top: 0;
+}
+
+.button{
+    margin-left: -5cm;
+    height: 1cm;
+    width: 2cm;
+    border-radius: 8px;
+    background-color:#c50000;
+    color: white;
+    border-width: 0cap;
+    font-size: large;
+    font-weight: bold;
+}
+    
+.button:hover, .button:focus {
+    background: #ff3838;
+}
+
+.main-header {
+    display: flex; /* Вмикаємо гнучкий контейнер */
+    justify-content: space-between; /* Розштовхує елементи по краях: лого зліва, кнопки в центрі, юзер справа */
+    align-items: center; /* Вирівнює все по вертикалі, щоб текст не "стрибав" */
+    
+    padding: 10px 20px;
+    background-color: #f8f9fa; /* Світлий фон для шапки */
+    border-bottom: 1px solid #ddd;
+    position: sticky; /* Щоб шапка залишалася вгорі при скролі */
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px; /* Робить однакові відступи між кнопками */
+}
+
+/* Робимо шапку на всю ширину вгорі */
+.main-navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 10px 0;
+    width: 100%;
+}
+
+/* Контейнер, який тримає все в лінію */
+.nav-container {
+    max-width: 1200px; /* Щоб контент не розповзався на занадто широких екранах */
+    margin: 0 auto;    /* Центруємо сам контейнер */
+    display: flex;     /* ВМИКАЄМО ФЛЕКС */
+    justify-content: space-between; /* Розштовхуємо: лого - ліво, кнопки - центр, юзер - право */
+    align-items: center;    /* Вирівнюємо по висоті, щоб нічого не "скакало" */
+    padding: 0 20px;
+}
+
+/* Прибираємо стандартні відступи у заголовка */
+.nav-logo {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+/* Відступи між кнопками */
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* Стиль для вітання */
+.user-menu {
+    font-size: 14px;
+}
+
+.logout-link {
+    margin-left: 10px;
+    color: #ff4757;
+    text-decoration: none;
+}
